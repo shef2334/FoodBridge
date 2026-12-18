@@ -1,0 +1,8 @@
+# Restaurant Users Database File
+# Format: user_id|username|password_hash|email|user_type|organization_name|location|created_at|is_active
+# User types: 1=Restaurant, 2=NGO, 3=Admin
+
+1001|abd|000000000b885c8b00000001658334d5|abc@gmail.com|1|qwer|Mumbai|1763350713|1
+1003|test_restaurant|0000d0b6d91da15b001946244a968a05|test@restaurant.com|1|Test Restaurant|Mumbai|1763353108|1
+1005|retest_restaurant|0000d0b6d91da15b001946244a968a05|retest@restaurant.com|1|Retest Restaurant|Mumbai|1763356914|1
+1006|Priyanshu|001ae4e937eef6290341b83dc5efcef7|aaa@gmail.com|1|Apna Dabha|Delhi|1763486064|1

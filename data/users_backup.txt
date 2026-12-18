@@ -1,0 +1,6 @@
+# User Database File
+# Format: user_id|username|password_hash|email|user_type|organization_name|location|created_at|is_active
+# User types: 1=Restaurant, 2=NGO, 3=Admin
+
+1001|abd|000000017c78c98f0000002e12a06851|abc@gmail.com|1|qwer|Mumbai|1763350713|1
+1002|ngo|000000017c78c98f0000002e12a06851|abc1@gmail.com|2|asdf|Mumbai|1763350860|1

@@ -1,0 +1,4 @@
+# NGO Requests Queue File
+# Format: ngo_name|food_type_requested|quantity_needed|location|priority_level|request_id
+
+asdf|rice|5|Mumbai|2|2

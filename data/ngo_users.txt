@@ -1,0 +1,6 @@
+# NGO Users Database File
+# Format: user_id|username|password_hash|email|user_type|organization_name|location|created_at|is_active
+# User types: 1=Restaurant, 2=NGO, 3=Admin
+
+1002|ngo|000000000b885c8b00000001658334d5|abc1@gmail.com|2|asdf|Mumbai|1763350860|1
+1004|test_ngo|0000d0b6d91da15b001946244a968a05|test@ngo.com|2|Test NGO|Mumbai|1763356519|1

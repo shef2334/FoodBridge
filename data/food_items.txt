@@ -1,0 +1,8 @@
+# Food Items Priority Queue File
+# Format: restaurant_name|food_type|quantity|expiry_time|location|id
+
+yuo|rice|5|1763329404|Mumbai|1
+qwer|curry|10|1763358659|Mumbai|3
+Test Restaurant|Rice|50|1763363445|Mumbai|4
+Retest Restaurant|Bread|30|1763364137|Mumbai|5
+Apna Dabha|Rice|2|1763493284|Delhi|6

@@ -1,0 +1,7 @@
+build/
+foodbridge
+foodbridge.exe
+*.o
+__pycache__/
+.DS_Store
+__MACOSX/

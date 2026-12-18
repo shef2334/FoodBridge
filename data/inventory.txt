@@ -1,0 +1,9 @@
+# Food Inventory File
+# Format: food_id|restaurant_name|food_type|available_quantity|original_quantity|status
+
+1|yuo|rice|5|5|available
+2|qwer|rice|0|5|allocated
+3|qwer|curry|10|10|available
+4|Test Restaurant|Rice|50|50|available
+5|Retest Restaurant|Bread|30|30|available
+6|Apna Dabha|Rice|2|2|available

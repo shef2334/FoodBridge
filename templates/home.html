@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodBridge - Bridge the Gap Between Food Waste and Hunger</title>
+    <link rel="stylesheet" href="/static/css/style.css?v=2">
+    <link rel="stylesheet" href="/static/css/home.css?v=2">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">FoodBridge</div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <a href="/restaurant-dashboard" class="btn-signin" style="text-decoration: none; display: inline-block;">Restaurant</a>
+                <a href="/ngo-dashboard" class="btn-signin" style="text-decoration: none; display: inline-block; margin-left: 10px;">NGO</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Bridge the Gap Between Food Waste and Hunger</h1>
+            <p>Connect restaurants with NGOs to redistribute leftover food efficiently and reduce waste while feeding communities in need.</p>
+            <div class="stats-grid">
+                <!-- Live values from /api/stats (computed from data/*.txt) -->
+                <div class="stat-box">
+                    <div class="stat-number" id="stat-units">–</div>
+                    <div class="stat-label">Food Units Matched</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number" id="stat-matches">–</div>
+                    <div class="stat-label">Matches Made</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number" id="stat-restaurants">–</div>
+                    <div class="stat-label">Registered Restaurants</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number" id="stat-ngos">–</div>
+                    <div class="stat-label">Registered NGOs</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Platform Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>Secure Authentication</h3>
+                    <p>Multi-factor authentication for secure access to your account.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Real-time Notifications</h3>
+                    <p>Instant alerts for food matches, pickup confirmations, and important updates via push notifications.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Priority-Based Allocation</h3>
+                    <p>Advanced priority queue system ensures food items with shorter expiry times are distributed first.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Location Matching</h3>
+                    <p>Hash map-based geographic matching connects nearby restaurants with local NGOs for efficient distribution.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Real-Time Updates</h3>
+                    <p>Live system keeps all parties informed about matches, pickups, and delivery status.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Impact Analytics</h3>
+                    <p>Comprehensive tracking of food saved, people served, and environmental impact metrics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About FoodBridge</h2>
+            <p class="tagline">"Bridging Surplus to Need, One Meal at a Time"</p>
+            
+            <div class="team-section">
+                <h3>Our Team</h3>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <img src="/static/team/tanya.jpg" alt="Tanya Maheshwari" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27150%27 height=%27150%27%3E%3Crect fill=%27%23ddd%27 width=%27150%27 height=%27150%27/%3E%3Ctext x=%2750%25%27 y=%2750%25%27 text-anchor=%27middle%27 dy=%27.3em%27 fill=%27%23999%27%3ETanya%3C/text%3E%3C/svg%3E'">
+                        <h4>Tanya Maheshwari</h4>
+                    </div>
+                    <div class="team-member">
+                        <img src="/static/team/kriti.jpg" alt="Kriti" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27150%27 height=%27150%27%3E%3Crect fill=%27%23ddd%27 width=%27150%27 height=%27150%27/%3E%3Ctext x=%2750%25%27 y=%2750%25%27 text-anchor=%27middle%27 dy=%27.3em%27 fill=%27%23999%27%3EKriti%3C/text%3E%3C/svg%3E'">
+                        <h4>Kriti</h4>
+                    </div>
+                    <div class="team-member">
+                        <img src="/static/team/shefali.png" alt="Shefali Yadav" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27150%27 height=%27150%27%3E%3Crect fill=%27%23ddd%27 width=%27150%27 height=%27150%27/%3E%3Ctext x=%2750%25%27 y=%2750%25%27 text-anchor=%27middle%27 dy=%27.3em%27 fill=%27%23999%27%3EShefali%3C/text%3E%3C/svg%3E'">
+                        <h4>Shefali Yadav</h4>
+                    </div>
+                    <div class="team-member">
+                        <img src="/static/team/priyanshu.png" alt="Priyanshu Choudhary" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27150%27 height=%27150%27%3E%3Crect fill=%27%23ddd%27 width=%27150%27 height=%27150%27/%3E%3Ctext x=%2750%25%27 y=%2750%25%27 text-anchor=%27middle%27 dy=%27.3em%27 fill=%27%23999%27%3EPriyanshu%3C/text%3E%3C/svg%3E'">
+                        <h4>Priyanshu Choudhary</h4>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-section">
+                    <h3>What is FoodBridge?</h3>
+                    <p>FoodBridge is a digital platform that connects restaurants, cafes, and food providers with nonprofit organizations, shelters, and community groups. We make it simple to redirect surplus food from going to waste to reaching people who need it most—bridging the gap between abundance and need.</p>
+                </div>
+                
+                <div class="about-section">
+                    <h3>Why We Exist</h3>
+                    <p>Every day, thousands of meals go to waste while millions face hunger. Traditional food redistribution is often slow, inefficient, and lacks transparency. FoodBridge was created to solve this problem—using technology to make food sharing instant, trackable, and impactful. We believe that no meal should go to waste when someone, somewhere, is hungry.</p>
+                </div>
+                
+                <div class="about-section">
+                    <h3>How It Works</h3>
+                    <p>Our platform is designed for simplicity and speed:</p>
+                    <ul>
+                        <li><strong>Restaurants & Food Providers</strong> list surplus meals with details like quantity, location, and expiry time.</li>
+                        <li><strong>NGOs & Community Groups</strong> search available food, request what they need, and coordinate pickup.</li>
+                        <li><strong>Real-Time Matching</strong> ensures food with shorter shelf life is prioritized, reducing waste.</li>
+                        <li><strong>Impact Tracking</strong> shows how many meals saved, people fed, and CO₂ emissions prevented.</li>
+                    </ul>
+                </div>
+                
+                <div class="about-section">
+                    <h3>Our Goals</h3>
+                    <p>FoodBridge is more than a platform—it's a movement toward sustainability, community, and compassion. By connecting surplus with need, we aim to:</p>
+                    <ul>
+                        <li><strong>Fight Hunger:</strong> Provide nutritious meals to those facing food insecurity.</li>
+                        <li><strong>Reduce Waste:</strong> Divert surplus food from landfills before it expires.</li>
+                        <li><strong>Support Communities:</strong> Strengthen partnerships between businesses and nonprofits.</li>
+                        <li><strong>Promote Sustainability:</strong> Lower carbon footprints and encourage responsible consumption.</li>
+                    </ul>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <p>We'd love to hear from you! Contact us anytime for support, partnerships, or feedback.</p>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>Address</h4>
+                        <p>FoodBridge HQ<br>New Delhi, India</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Phone</h4>
+                        <p>+91 98765 43210</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Email</h4>
+                        <p>support@foodbridge.org</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Office Hours</h4>
+                        <p>Mon–Fri<br>9:00 AM to 6:00 PM</p>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>FoodBridge</h3>
+                    <p>Connecting restaurants with NGOs to reduce food waste and fight hunger in communities.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="/dashboard">Dashboard</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FoodBridge Platform. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Fill the hero stats with live numbers from the server.
+        fetch('/api/stats')
+            .then(r => r.json())
+            .then(s => {
+                const set = (id, v) => {
+                    document.getElementById(id).textContent = (v ?? 0).toLocaleString('en-IN');
+                };
+                set('stat-units', s.mealsSaved);
+                set('stat-matches', s.totalMatches);
+                set('stat-restaurants', s.partnerRestaurants);
+                set('stat-ngos', s.activeNGOs);
+            })
+            .catch(() => { /* leave the "–" placeholders if the API is unreachable */ });
+    </script>
+</body>
+</html>
+
